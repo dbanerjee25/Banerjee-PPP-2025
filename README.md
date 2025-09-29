@@ -1,8 +1,1 @@
-echo "# Banerjee-PPP-2025" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/dbanerjee25/Banerjee-PPP-2025.git
-git push -u origin main
-
+I’d like to complete the Harvard CS50 course to gain more background in programming. I would like to put a specific focus on C, HTML, and Java. The skill from the course will be crossed with a bit of software development to create an A.I oriented app that will help analyze the neurological strengths and networks of an individual. This will then suggest the forms of neurologically driven learning that will help them achieve their goals best and help them to facilitate them. The idea to to put several study resources in one singular platform. As I learn the different forms of code for my certification course, I would like to pursue in the creation of each portion of the app that involves that form of programming in tandem. Additionally, since A.I will be involved, I’d also like to take a certification course on Machine Learning and A.I programming and creation after I finish CS50 (if possible).
